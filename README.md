@@ -66,7 +66,7 @@ The project involved:
 * **Analysis by country, product category, and customer segment.**
 * **Monthly and seasonal analysis.**
 * **Interactive dashboard development.**
-* **Business storytelling using the SQCA (Situation, Complication, Question, Answer) framework.**
+* **Business storytelling using the SCQA (Situation, Complication, Question, Answer) framework.**
 
 ## 📊 Key Findings
 
